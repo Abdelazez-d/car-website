@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+<style>
+*{
+margin: 0;
+padding: 0;
+}
+body{
+background: #f4f7f6;    
+color: #333;
+font-family: sans-serif;
+
+}
+h2{
+    color: #192a56;
+}
+p{
+    color: #192a56;
+
+}
+.crud{
+    width: 80%;
+    margin: auto;
+}
+.head{
+    text-align: center;
+text-transform: uppercase;
+margin: 10px 0;
+}
+
+input{
+    width: 100%;
+height: 30px;
+outline: none;
+border: 1px solid #00a8ff;
+border-radius: 4px; ;
+margin: 4px 0;
+padding: 4px;
+color: black;
+}
+input:focus{
+    background: #00a8ff;
+    border-color: #5da2d5; 
+transform: scale(1.1);
+}
+.price input{
+    width: 20%;
+}
+#total{
+    background: #00a8ff;
+    padding: 5px 2px;
+    border-radius: 4px;
+}
+#total::before{
+    content: 'Total:';
+}
+button{
+    width: 100%;
+    height: 30px; 
+background-color: #fff;
+outline: none;   
+border: 1px solid #00a8ff;
+border-radius: 4px;
+cursor: pointer;
+transition: 0.5;
+}
+button:hover{
+    background-color: rgba(255, 255, 255, 0.431);
+    letter-spacing: 1px;
+
+}
+.btnsearch{
+    display: flex;
+justify-content: space-between;
+}
+.btnsearch button{
+width: 45%;
+}
+table{
+    width: 100%;
+    text-align: center;
+    margin: 10px 0;
+}
+
+table th{
+    text-transform: uppercase;
+}
+th,td{
+    padding: 5px;
+
+    
+}
+td{
+    background:black;
+}
+th{
+    background: blue;
+    color: brown;
+}
+
+
+</style>
+          
+</head>
+
+<body>
+<div class="crud" >
+<div class="head">
+<h2>crud</h2> 
+<p>PRODUCT MANAGEMENT SYSTEM </p>   
+</div>
+
+
+<div class="inputs">
+<input type="text" id="title" placeholder="title" >
+<div class="price">
+<input onkeyup=" gettotal()
+"  type="number" id="price" placeholder="price" >
+<input onkeyup=" gettotal()
+" type="number" id="taxes" placeholder="taxes" >
+<input onkeyup=" gettotal()
+" type="number" id="ads" placeholder="ads" >
+<input onkeyup=" gettotal()
+" type="number" id="discount" placeholder="discount" >
+<small id="total"></small>
+
+</div>
+<input type="number" id="count" placeholder="count" >
+<input type="text" id="category" placeholder="category" >
+<button id="submit" >Create</button>
+
+</div>
+
+
+
+
+<div class="outputs">
+    <div class="searchBlock">
+<input type="text" id="search" placeholder="search" >   
+<div class="btnsearch">
+    <button id="searchTitle">search By Title</button>
+    <button id="searchCategory">search By Category</button>
+
+
+</div>     
+    </div>
+
+<table>
+    <tr>
+        <th>id</th>
+        <th>title</th>
+        <th>price</th>
+        <th>taxes</th>
+        <th>ads</th>
+        <th>discount</th>
+        <th>total</th>
+
+        <th>category</th>
+        <th>update</th>
+        <th>delete</th>
+    </tr>
+    <tbody>
+        <tr>
+<td>1</td>
+<td>BMW</td>
+<td>500000$</td>
+<td>50000$</td>
+<td>10000$</td>
+<td>10000$</td>
+<td>550000$</td>
+<td>car</td>
+<td><button id="update">update</button></td>
+<td><button id="delete">delete</button></td>
+
+</tr>
+<tr>
+<td>2</td>
+<td>Kia</td>
+<td>100000$</td>
+<td>10000$</td>
+<td>5000$</td>
+<td>5000$</td>
+<td>110000$</td>
+<td>car</td>
+<td><button id="update">update</button></td>
+<td><button id="delete">delete</button></td>
+    
+</tr>
+<tr>
+<td>3</td>
+<td>Bugatti</td>
+<td>600000$</td>
+<td>60000$</td>
+<td>20000$</td>
+<td>20000$</td>
+<td>660000$</td>
+<td>car</td>
+<td><button id="update">update</button></td>
+<td><button id="delete">delete</button></td>
+        
+</tr>
+<tr>
+<td>4</td>
+<td>Porsche</td>
+<td>100000$</td>
+<td>10000$</td>
+<td>5000$</td>
+<td>5000$</td>
+<td>110000$</td>
+<td>car</td>
+<td><button id="update">update</button></td>
+<td><button id="delete">delete</button></td>
+            
+</tr>
+<tr>
+<td>5</td>
+<td>Ferrari</td>
+<td>173000$</td>
+<td>20000$</td>
+<td>20000$</td>
+<td>10000$</td>
+<td>203000$</td>
+<td>car</td>
+<td><button id="update">update</button></td>
+<td><button id="delete">delete</button></td>
+                
+</tr>
+                
+    </tbody>
+</table>
+
+
+</div>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="script.js" ></script>
+
+</body>
+
+</html>
+
